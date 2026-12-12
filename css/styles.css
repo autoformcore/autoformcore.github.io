@@ -13,7 +13,7 @@ VARIABLES
     --accent: oklch(49.539% 0.17645 261.435);
     --accent-transparent: oklch(39.539% 0.17645 261.435 / 0.8);
 
-    --navbarHeight: 40px;
+    --navbarHeight: 50px;
 }
 
 * {
@@ -42,7 +42,7 @@ h1 {
     text-wrap: balance;
     font-family: "space grotesk";
     font-weight: 600;
-    font-size: clamp(2.5rem, 4vw, 3rem);
+    font-size: clamp(2rem, 4vw, 2.5rem);
     text-align: center;
     width: 100%;
     text-align: left;
@@ -97,7 +97,7 @@ LAYOUT
 
 .container {
     max-width: 1200px;
-    width: 90%;
+    width: 90vw;
     margin: 0 auto;
 }
 
@@ -162,9 +162,9 @@ COMPONENTS
 }
 
 .glass-material {
-    background-color: oklch(92% 0 0 / 0.5);
-    backdrop-filter: blur(8px);
-    -webkit-backdrop-filter: blur(8px);
+    background-color: oklch(92% 0 0 / 0.8);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(25px);
 }
 
 .card-rise:hover {
@@ -247,7 +247,18 @@ nav .container {
 .logoAutoform {
     display: flex;
     margin-right: auto;
+    font-size: 25px;
+    font-family: poppins;
+    font-weight: 500;
+    color: var(--txt-main);
 }
+/*
+.logoAutoform svg {
+    width: 70px;
+    height: auto;
+    display: block;
+    color: var(--txt-main);
+}*/
 
 .navbarLinks {
     font-family: "poppins", sans-serif;
@@ -293,29 +304,37 @@ nav .container {
     transform: translateX(100%);
     display: flex;
     flex-direction: column;
-    gap: 20px;
+    justify-content: space-between;
     top: 0;
     right: 0;
     height: 100vh;
-    width: min(75%, 350px);
+    width: min(85%, 450px);
     transition: .2s ease-out;
-    padding: 20px;
     box-shadow: 15px 0 10px 20px rgba(0, 0, 0, 0.2);
-    border-left: 1px solid var(--borderCol);
 }
 
-.sidebarLinks {
+.sidebarSectionTop {
     width: 100%;
-    margin: 0 20px;
-    font-family: "poppins", sans-serif;
-    font-weight: 400;
-    font-size: 1.3rem;
-    color: var(--txt-main);
-    transition: .2s ease-out;
+    display: flex;
+    flex-direction: row;
+    justify-content: end;
+    padding-right: min(5vw,60px);
 }
 
-.sidebarLinks:hover {
-    color: var(--accent);
+.sidebarSectionLinks {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 40px;
+    margin-bottom: 70px;
+}
+
+.sidebarSectionLinks a {
+    font-size: 30px;
+    font-family: sora;
+    color: var(--txt-main);
+    width: 100%;
+    transition: .2s ease-out;
 }
 
 .closeSidebar, .openSidebar {
@@ -509,6 +528,7 @@ HOMEPAGE
 
 .homepage-section-ctas {
     margin: 4vh 0;
+    margin-bottom: 6vh;
     display: flex;
     flex-direction: row;
     align-items: center;
@@ -765,7 +785,6 @@ APPROACH PAGES
 }
 
 .carousel-button:hover {
-    background-color: var(--accent);
     cursor: pointer;
 }
 

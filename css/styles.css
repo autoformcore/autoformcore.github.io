@@ -750,7 +750,7 @@ APPROACH PAGES
     width: 100%;
     gap: min(5vw, 30px);
     scrollbar-width: none;
-    scroll-snap-type: x mandatory;
+    scroll-snap-type: x proximity;
     scroll-behavior: smooth;
 }
 
